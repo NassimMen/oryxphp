@@ -3,14 +3,13 @@
 Défi « Re-bienvenue au PHP » (hub Lycée et UFA Robert Schuman), appliqué au sujet national
 « L'assistance numérique d'un explorateur en conditions extrêmes », Nuit de l'Info 2026.
 
+## ce video est un Guide comment d'executer le site web local :
+il faut installer [Xamp](https://sourceforge.net/projects/xampplite/) 
+regarder le video : https://www.youtube.com/watch?v=eXqrgxtGctg
+
 ## Contraintes
 PHP 8.1+ écrit from scratch : aucun framework, aucune bibliothèque, aucun Composer, aucun JavaScript.
 Le navigateur ne reçoit que du HTML, du CSS et du SVG.
-
-## ce video est un Guide comment d'executer le site web local :
-il faut installer [Xamp](https://sourceforge.net/projects/xampplite/) 
-regarder le video : 
-
 
 ## Fonctions
 - Cockpit : environnement, risque thermique, prévisions (Open-Meteo), eau et énergie
